@@ -1,0 +1,39 @@
+---
+description: Commit structure and PR workflow after implementation
+alwaysApply: true
+---
+
+# Post-Implementation Workflow
+
+After completing an implementation, follow this workflow:
+
+## 1. Commit
+
+Create a commit with this structure:
+
+```
+feat | fix | refac | chore: short description
+
+- Bullet point 1
+- Bullet point 2
+```
+
+**Type prefixes:**
+- `feat:` new feature
+- `fix:` bug fix
+- `refac:` refactoring
+- `chore:` maintenance (deps, config, etc.)
+
+**Example:**
+```
+feat: add supplier registration token validation
+
+- Validate token expiry before rendering form
+- Add error state for invalid/expired tokens
+```
+
+## 2. Pull Request
+
+- Check if a pull request is already open for the current branch
+- If **no PR exists**, create one and provide the URL to the user
+- If a PR exists, inform the user they can review it at the existing URL

@@ -1,0 +1,17 @@
+---
+description: Ultracite Rules - AI-Ready Formatter and Linter
+globs: *.ts, *.tsx, *.js, *.jsx, *.json, *.jsonc, *.html, *.vue, *.svelte, *.astro, *.css, *.yaml, *.yml, *.graphql,*.gql, *.md, *.mdx, *.grit"
+alwaysApply: true
+---
+
+# Code quality review
+
+
+- Allways use the `code-reviewer`, `performance-auditor` and `security-auditor` subagents to verify the implementation after every bigger implementation 
+- Separate the tasks into non overlaping batches and launch multiple `senior-developer` subagents to implement the problems discovered by the auditors agents
+
+- When changing a important part of the project, pass it to the `docs-researcher` subagent to mantain the docs updated
+
+- When not to use:
+    - Small refactors;
+    - Small error fixes;
